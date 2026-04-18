@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Array</h1>
+        
+        <div class="demo-box">
+            <h3>Sample Array:</h3>
+            <pre><code>myColor = ["Red", "Green", "White", "Black"];</code></pre>
+        </div>
+
+        <div class="demo-box">
+            <h3>1. Using <code>myColor.toString()</code></h3>
+            <p>Converts array to string with comma separators:</p>
+            <button onclick="showToString()">Run toString()</button>
+            <div id="output1" class="output" style="display:none;"></div>
+        </div>
+
+        <div class="demo-box">
+            <h3>2. Using <code>myColor.join()</code></h3>
+            <p>Default comma separator (same as toString):</p>
+            <button onclick="showJoin()">Run join()</button>
+            <div id="output2" class="output" style="display:none;"></div>
+        </div>
+
+        <div class="demo-box">
+            <h3>3. Using <code>myColor.join('+')</code></h3>
+            <p>Custom separator with '+':</p>
+            <button onclick="showJoinPlus()">Run join('+')</button>
+            <div id="output3" class="output" style="display:none;"></div>
+        </div>
+
+        <div class="demo-box">
+            <h3>Complete Program:</h3>
+            <button onclick="runAll()">Run All Methods</button>
+            <div id="outputAll" class="output" style="display:none;"></div>
+        </div>
+    </div>
+
+    <script>
+        const myColor = ["Red", "Green", "White", "Black"];
+
+        function showToString() {
+            const result = myColor.toString();
+            document.getElementById('output1').textContent = `"${result}"`;
+            document.getElementById('output1').style.display = 'block';
+        }
+
+        function showJoin() {
+            const result = myColor.join();
+            document.getElementById('output2').textContent = `"${result}"`;
+            document.getElementById('output2').style.display = 'block';
+        }
+
+        function showJoinPlus() {
+            const result = myColor.join('+');
+            document.getElementById('output3').textContent = `"${result}"`;
+            document.getElementById('output3').style.display = 'block';
+        }
+
+        function runAll() {
+            const output = document.getElementById('outputAll');
+            output.innerHTML = `
+                <strong>myColor.toString():</strong> "${myColor.toString()}"<br><br>
+                <strong>myColor.join():</strong> "${myColor.join()}"<br><br>
+                <strong>myColor.join('+'):</strong> "${myColor.join('+')}"
+            `;
+            output.style.display = 'block';
+        }
+    </script>
+</body>
+</html> 

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Form Test</title>
+</head>
+<body>
+
+  <table border="1" cellpadding="15" width="600">
+    <tr>
+      <td colspan="2"><b>HTML Form Test</b></td>
+    </tr>
+
+    <tr>
+      <td colspan="2">
+        <form action="" method="post">
+
+          <table cellpadding="10">
+
+            <!-- Name -->
+            <tr>
+              <td>Name</td>
+              <td><input type="text" name="name" size="25"></td>
+            </tr>
+
+            <!-- Address -->
+            <tr>
+              <td>Address</td>
+              <td><input type="text" name="address" size="25"></td>
+            </tr>
+
+            <!-- Email -->
+            <tr>
+              <td>Email</td>
+              <td><input type="text" name="email" size="25"></td>
+            </tr>
+
+            <!-- Gender -->
+            <tr>
+              <td>Gender</td>
+              <td>
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female
+              </td>
+            </tr>
+
+            <!-- Hobbies -->
+            <tr>
+              <td>Hobbies</td>
+              <td>
+                <input type="checkbox" name="hobbies" value="sports"> Sports
+                <input type="checkbox" name="hobbies" value="movies"> Movies
+                <input type="checkbox" name="hobbies" value="travelling"> Travelling
+              </td>
+            </tr>
+
+            <!-- Country -->
+            <tr>
+              <td>Country</td>
+              <td>
+                <select name="country">
+                  <option value="nepal" selected>Nepal</option>
+                  <option value="india">India</option>
+                  <option value="usa">USA</option>
+                  <option value="uk">UK</option>
+                  <option value="australia">Australia</option>
+                </select>
+              </td>
+            </tr>
+
+            <!-- Message -->
+            <tr>
+              <td>Message</td>
+              <td>
+                <textarea name="message" rows="8" cols="40"></textarea>
+              </td>
+            </tr>
+
+            <!-- Buttons -->
+            <tr>
+              <td></td>
+              <td>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+              </td>
+            </tr>
+
+          </table>
+
+        </form>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

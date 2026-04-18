@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table of multiple things</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: white;
+        }
+        .table-container {
+            width: 80%;
+            max-width: 600px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: rgb(120, 60, 51);
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: white; 
+        }
+        tr:nth-child(odd) {
+            background-color: white; 
+        }
+        img {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="table-container">
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>S.N.</th>
+                    <th>Name</th>
+                    <th>Image</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        const data = [
+            { sn: 1, name: 'american express', image: '1.jpg' },
+            { sn: 2, name: 'eagle', image: '2.jpg' },
+            { sn: 3, name: 'castle', image: '3.jpg' },
+            { sn: 4, name: 'cars', image: '4.jpg' }
+        ];
+        function populateTable() {
+            const tbody = document.getElementById('tableBody');
+            data.forEach(item => {
+                const row = tbody.insertRow();
+                row.innerHTML = `
+                    <td>${item.sn}</td>
+                    <td>${item.name}</td>
+                    <td><img src="${item.image}" alt="${item.name} image" onerror="this.src='https://via.placeholder.com/50?text=${item.sn}'"></td>
+                `;
+            });
+        }
+        window.onload = populateTable;
+    </script>
+</body>
+</html>

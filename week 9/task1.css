@@ -1,0 +1,105 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+hr {
+    border-color: antiquewhite;
+    width: 900px;
+}
+
+.bdr {
+    border: 9px solid antiquewhite;
+    width: 819px;
+    height: 378px;
+}
+
+.box {
+    background-color: antiquewhite;
+    border: 0.3px solid black;
+    width: 819px;
+    height: 378px;
+    position: relative;
+}
+
+.row {
+    background-color: white;
+    border: 0.3px solid black;
+    width: 263px;
+    height: 63px;
+    text-align: center;
+    line-height: 60px;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    right: 3px;
+}
+
+#col1 {
+    font-weight: 600;
+    top: 3.9px;
+    left: 6px;
+    right: 3.9px;
+}
+
+#col2 {
+    font-weight: 600;
+    top: 3.9px;
+    left: 276px;
+    right: 3px;
+
+}
+
+#col3 {
+    font-weight: 600;
+    top: 3.9px;
+    left: 546px;
+    right: 3px;
+}
+
+.blue {
+    background-color: rgb(167, 204, 246);
+    border: 0.3px solid black;
+    width: 263px;
+    height: 293px;
+    position: absolute;
+    top: 73px;
+    left: 6px;
+    right: 3.9px;
+}
+
+.yellow {
+    background-color: yellow;
+    border: 0.3px solid black;
+    width: 263px;
+    height: 63px;
+    text-align: end;
+    line-height: 60px;
+    position: absolute;
+    top: 73px;
+    left: 276px;
+    right: 3.9px;
+}
+
+.red {
+    background-color: #ff0000;
+    border: 0.3px solid black;
+    width: 263px;
+    height: 63px;
+    text-align: center;
+    line-height: 60px;
+    position: absolute;
+    top: 73px;
+    left: 546px;
+    right: 3.9px;
+}
+
+.green {
+    background-color: darkgreen;
+    border: 0.3px solid black;
+    width: 531px;
+    height: 226px;
+    position: absolute;
+    top: 140px;
+    left: 278px;
+    right: 3.9px;
+}
